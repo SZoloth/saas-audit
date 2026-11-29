@@ -1,0 +1,291 @@
+{
+  "date": "2026-11-29",
+  "vendors": [
+    {
+      "slug": "vercel",
+      "pricesUsd": [
+        20
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "db67367a1cd88bcc4b28545a5031dbfaba788564268ce73901e348c6782b0254"
+    },
+    {
+      "slug": "elevenlabs",
+      "pricesUsd": [
+        5,
+        6,
+        8,
+        18,
+        22,
+        37,
+        82,
+        99,
+        249,
+        299,
+        825,
+        990
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "4f6bc95bd1d12d579ae4d2e8e27192719357c5f13a526a640d92f019bfe91fab"
+    },
+    {
+      "slug": "cursor",
+      "pricesUsd": [
+        8,
+        30,
+        100,
+        200
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "83f7d77ee84d2b60f27549bbccf24aaa9135eb9c3280e30c318deda65dec740b"
+    },
+    {
+      "slug": "anthropic",
+      "pricesUsd": [
+        17,
+        20,
+        100,
+        200,
+        500
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "737a657b39e9889b8c08e9cd1ff327d5888faa552a34ddc6dd037a5cd3b22599"
+    },
+    {
+      "slug": "github",
+      "pricesUsd": [
+        4,
+        5,
+        21
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "02cbf8caf61e9a03f064b387ded7fb9a9e9778b017129d99a6ace08db969993f"
+    },
+    {
+      "slug": "posthog",
+      "pricesUsd": [],
+      "entWall": false,
+      "sso": true,
+      "sha256": "5881e0dc43cf33eb487258dd5be797356b6a8268300b82cdcb16a4c67c5f60da"
+    },
+    {
+      "slug": "sentry",
+      "pricesUsd": [
+        26,
+        80
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "e43424943f08e3b0285af63afc3b59daebf87914e1003bda5be055b852629b1e"
+    },
+    {
+      "slug": "supabase",
+      "pricesUsd": [
+        10,
+        25,
+        75,
+        100
+      ],
+      "entWall": false,
+      "sso": true,
+      "sha256": "ec9f84e884e0d59bbdd4dacebbc3e3a896357d2cf42db2eded14d66c9f603ea5"
+    },
+    {
+      "slug": "replit",
+      "pricesUsd": [],
+      "entWall": true,
+      "sso": true,
+      "sha256": "30e6052fe8d16054778988950fea50ac4c7e974c3e66dd494be202ec22524d39"
+    },
+    {
+      "slug": "retool",
+      "pricesUsd": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        15,
+        50
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "39703a6eae328a6495c5c0f42a6c7a61a133976656df0658cb07a8bc66110f6b"
+    },
+    {
+      "slug": "linear",
+      "pricesUsd": [
+        10,
+        16
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "a0869d89b2391612ede450ccfaa9ebfc79676f056bce6c135f946014ad0918b3"
+    },
+    {
+      "slug": "railway",
+      "pricesUsd": [
+        300
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "295d13b1b1e8c6c2641e013b0940753956c96ae32f342cb13b939cd9ab12e455"
+    },
+    {
+      "slug": "neon",
+      "pricesUsd": [
+        15,
+        701
+      ],
+      "entWall": true,
+      "sso": false,
+      "sha256": "37262999c5cb0e96901ac7216623aab579cf27fc2ea29d31935fdd66a42dd6ec"
+    },
+    {
+      "slug": "datadog",
+      "pricesUsd": [
+        16,
+        20,
+        25,
+        30,
+        40,
+        55,
+        160,
+        200,
+        240
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "7f993604a34f8a0010c59ce7a38a0cef9c9456f3e5f14b7e98b6c2100c537a6a"
+    },
+    {
+      "slug": "cloudflare",
+      "pricesUsd": [
+        5,
+        7,
+        10,
+        20,
+        25,
+        200,
+        250
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "900b94e93c3e4ae4e4677ab557709663c6c765182f8d7d35a39a2416ab41ea9f"
+    },
+    {
+      "slug": "notion",
+      "pricesUsd": [
+        8,
+        10,
+        20
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "b88de0c29b2b62515020ac3be273ba7641debd6ce0a9afc4b5dc33c3bcdc75ee"
+    },
+    {
+      "slug": "zapier",
+      "pricesUsd": [
+        13,
+        19,
+        33,
+        66,
+        69
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "f5a469f6c040c9d84a6eed83e008da568deff7d0041ee4bc08c4ec9d1e73be9b"
+    },
+    {
+      "slug": "figma",
+      "pricesUsd": [
+        3,
+        5,
+        12,
+        16,
+        25,
+        35,
+        55,
+        90
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "3804a602fa66ec98b0dac7a5e0b6652643b499df273da14d0f3c2ad17c9ed85b"
+    },
+    {
+      "slug": "flyio",
+      "pricesUsd": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        20,
+        29,
+        33,
+        50,
+        66,
+        199,
+        200,
+        500
+      ],
+      "entWall": false,
+      "sso": true,
+      "sha256": "58136918759463b060f320ea096ef32c2266968151050b11241871ce157235c9"
+    },
+    {
+      "slug": "airtable",
+      "pricesUsd": [
+        20,
+        45
+      ],
+      "entWall": true,
+      "sso": false,
+      "sha256": "7d4a79153619541357e2e87028fd7938606bf4c0b998e0eeac81340f1fe06ebe"
+    },
+    {
+      "slug": "loom",
+      "pricesUsd": [
+        18,
+        24
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "49aa0e10ee96cbf2633ca95be5e588c9de151a603d76a0b1bee292cfcabd916d"
+    },
+    {
+      "slug": "slack",
+      "pricesUsd": [],
+      "entWall": true,
+      "sso": true,
+      "sha256": "0fa0b45f77ff1d670d7a43cbdda296526f9b0d5695ac0d2639d557f09439707e"
+    },
+    {
+      "slug": "resend",
+      "pricesUsd": [
+        1
+      ],
+      "entWall": false,
+      "sso": true,
+      "sha256": "682816a53ffa09ba6e2fd894ae8dec616a9e5a36a8c3492d36c499cc56d34bcf"
+    },
+    {
+      "slug": "miro",
+      "pricesUsd": [
+        8,
+        20
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "dd4ec698ef9d1376579e85d0acc5dd0cfed17910463af562f044833a73e7ca33"
+    }
+  ]
+}
