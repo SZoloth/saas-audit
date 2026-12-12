@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-12",
+  "vendors": [
+    {
+      "slug": "vercel",
+      "pricesUsd": [
+        20
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "c4dbee894518ca95e612e0eb558841a1bdfe9e7f97d26a9d1c9b01820925c9dc"
+    },
+    {
+      "slug": "cursor",
+      "pricesUsd": [
+        8,
+        30,
+        100,
+        200
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "4cd992bc867e59d2a00359ada453e3c68c0cc8f0ed6fc47fa0bc008170e304a7"
+    },
+    {
+      "slug": "elevenlabs",
+      "pricesUsd": [
+        5,
+        6,
+        18,
+        22,
+        82,
+        99,
+        249,
+        299,
+        825,
+        990
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "8c839676bbf16df22803ad6f4d8f908e30373470a0e6f570f63314878a2e1e4e"
+    },
+    {
+      "slug": "anthropic",
+      "pricesUsd": [
+        17,
+        20,
+        100,
+        200,
+        500
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "e932c1da03f0770ff7856d3ed81d96190d917bd35285c3004b80240bc2cb8e03"
+    },
+    {
+      "slug": "github",
+      "pricesUsd": [
+        4,
+        5,
+        21
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "c393448b82ad18c05e1c5190c3cda49db4a62ff82ddd68ae45387b59766f9c72"
+    },
+    {
+      "slug": "retool",
+      "pricesUsd": [
+        4,
+        5,
+        6,
+        8,
+        10,
+        15,
+        50
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "948c82946a404e6b7b1dffe35d27760b810108df880380ff5fd8d042575e46b0"
+    },
+    {
+      "slug": "posthog",
+      "pricesUsd": [],
+      "entWall": false,
+      "sso": true,
+      "sha256": "7791d1f7bc2a3ec2d084ec3db9b1f20ad420099ca714295c8f32f2d4713023c8"
+    },
+    {
+      "slug": "supabase",
+      "pricesUsd": [
+        10,
+        25,
+        75,
+        100
+      ],
+      "entWall": false,
+      "sso": true,
+      "sha256": "eb2d688fff645c2c15414528ce277234b91d0f5827f96e77897c54745eac85f9"
+    },
+    {
+      "slug": "replit",
+      "pricesUsd": [],
+      "entWall": true,
+      "sso": true,
+      "sha256": "5fa74ed743bdab84b6ee47e37dfbfd78f3630da314e0408cead6beee3b9b8ff8"
+    },
+    {
+      "slug": "sentry",
+      "pricesUsd": [
+        26,
+        29,
+        89
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "c18db4168e666ac5086e3cdb57ac8e2067d0c830fc688de8903c77c92056d1c1"
+    },
+    {
+      "slug": "linear",
+      "pricesUsd": [
+        10,
+        16
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "e028e4b06c0b0152e777e56eea292e2452bac8e6438b779b9324fb62f81be46c"
+    },
+    {
+      "slug": "cloudflare",
+      "pricesUsd": [
+        5,
+        7,
+        10,
+        20,
+        25,
+        200,
+        250
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "6c9a0a48c1508e2698a24e49187a48c9634f736ac9f6a20c84b8df025e097d9a"
+    },
+    {
+      "slug": "datadog",
+      "pricesUsd": [
+        16,
+        20,
+        25,
+        30,
+        40,
+        55,
+        160,
+        200,
+        240
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "b0055fd55a3e31a0fb1f200f4fa71b4d8160717bb5a98a7c45b5cd4cfbbab012"
+    },
+    {
+      "slug": "railway",
+      "pricesUsd": [
+        300
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "8ec6c28d1cf9bf5ee2e521f8e36e3c397b4b1aeac2ff381bcc1d7bd63acb759a"
+    },
+    {
+      "slug": "flyio",
+      "pricesUsd": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13,
+        20,
+        29,
+        33,
+        50,
+        66,
+        199,
+        200,
+        500
+      ],
+      "entWall": false,
+      "sso": true,
+      "sha256": "6bb19eddc0fd6859bd808e99e50835bf474e9c9817dd85e2eb604e4e43495aab"
+    },
+    {
+      "slug": "notion",
+      "pricesUsd": [
+        8,
+        10,
+        20
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "26f8fa941ccc8e3b833af5e3001bae2b85d7646471c30a063e083b1fc89f7b1d"
+    },
+    {
+      "slug": "neon",
+      "pricesUsd": [
+        15,
+        701
+      ],
+      "entWall": true,
+      "sso": false,
+      "sha256": "631a55824a30258b0dfb35cac8adbc8704b16717067355003908f33113078f90"
+    },
+    {
+      "slug": "resend",
+      "pricesUsd": [
+        1
+      ],
+      "entWall": false,
+      "sso": true,
+      "sha256": "db8bbdc0199bd95f7034a0e147c667caef490d94355445d780f87b2ae08771cf"
+    },
+    {
+      "slug": "airtable",
+      "pricesUsd": [
+        20,
+        45
+      ],
+      "entWall": true,
+      "sso": false,
+      "sha256": "c1a03343ebc00fdd15514c3cf5b76f584340acf89483ac89923ce51b4d2bb929"
+    },
+    {
+      "slug": "loom",
+      "pricesUsd": [
+        18,
+        24
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "922f472fd6cacbae47a586ba276d96dd661cf8d35f20210bfe4274194c269b83"
+    },
+    {
+      "slug": "zapier",
+      "pricesUsd": [
+        19,
+        69
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "5f030568c96de8d0115a4c71591758819a6e0a566ffef5dfccf9c1f2ddc5f2b1"
+    },
+    {
+      "slug": "slack",
+      "pricesUsd": [],
+      "entWall": true,
+      "sso": true,
+      "sha256": "b34bada836cc9b96a85112c19549b83a9b6ffd889f0e3d3778fd12887db80531"
+    },
+    {
+      "slug": "figma",
+      "pricesUsd": [
+        3,
+        5,
+        12,
+        16,
+        25,
+        35,
+        55,
+        90
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "8ea1e9500ad05af17a6422f556b3fc21444a0c4fa7021f69c058d26257a35edc"
+    },
+    {
+      "slug": "miro",
+      "pricesUsd": [
+        8,
+        20
+      ],
+      "entWall": true,
+      "sso": true,
+      "sha256": "f17ec5de97d0f458f87f438baa24e31c757b01bc95cb13dca850f075f4c9e71d"
+    }
+  ]
+}
